@@ -11,6 +11,7 @@
   },
   "publisher": { "name": "local" },
   "license": "MIT",
+  "repository": "https://github.com/usmarcos/macrodeck-windows-media",
   "permissions": ["fs:user-files"],
   "compatibility": { "macroDeck": ">=3.0.0-0" },
   "ai": { "interaction": false, "generatedContent": false, "generatedAssets": true, "services": [] }

@@ -5,6 +5,24 @@ Plugin local para o Macro Deck com duas partes:
 - **Reprodutor "Mídia do Windows":** um provedor de música para o widget nativo *Reprodutor de música*. Lê as sessões de mídia do Windows (SMTC) e entrega título, artista, capa, progresso e controles (play/pause, próxima, anterior). O Spotify continua com a integração própria; o widget mostra o player que começou a tocar por último.
 - **Widget "Notificações do Windows":** mostra as últimas notificações do Windows em cartões, com imagem quando a notificação tem uma em arquivo local. Se adapta ao formato do tile (3 cartões em tile quadrado, 5 em tile alto, 4 em duas colunas em tile largo).
 
+## Capturas
+
+As imagens abaixo usam dados fictícios.
+
+**Reprodutor "Mídia do Windows"** (widget nativo *Reprodutor de música* com capa, progresso e controles):
+
+<p align="center"><img src="docs/midia-2x2.png" alt="Widget de mídia com capa, título, artista e barra de progresso" width="260"></p>
+
+**Widget "Notificações do Windows"** se adapta ao formato do tile (2x2, 2x4 e 4x2):
+
+<p align="center">
+  <img src="docs/notificacoes-2x2.png" alt="Notificações em tile 2x2" width="260">
+  <img src="docs/notificacoes-2x4.png" alt="Notificações em tile 2x4" width="260">
+</p>
+<p align="center">
+  <img src="docs/notificacoes-4x2.png" alt="Notificações em tile 4x2" width="520">
+</p>
+
 ## Requisitos
 
 - Windows 10/11, Macro Deck 3.0 ou superior.
