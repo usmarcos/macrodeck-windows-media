@@ -12,3 +12,5 @@ jobs:
       version: ${{ github.event.release.tag_name }}
       source: .
       changelog: ${{ github.event.release.body }}
+      # The Platform refuses builds made with a plugin CLI older than 3.0.0; the workflow's default is a beta.
+      cli-version: 3.1.0
