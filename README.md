@@ -32,7 +32,7 @@ As imagens abaixo usam dados fictícios.
 
 ```powershell
 macrodeck-plugin build --source . --output ./artifacts --force
-macrodeck-plugin validate --artifact ./artifacts/local.windows-media-<versão>.macroDeckPlugin
+macrodeck-plugin validate --artifact ./artifacts/com.marcossantos.windows-media-<versão>.macroDeckPlugin
 ```
 
 O `NuGet.config` desta pasta usa só o nuget.org, para o restore não depender de feeds privados configurados na máquina.
@@ -61,6 +61,14 @@ Valores entre 0,4 e 2,5. O deck atualiza em poucos segundos.
 
 - As notificações vêm do banco do Centro de Ações (`%LOCALAPPDATA%\Microsoft\Windows\Notifications\wpndatabase.db`), lido de uma cópia temporária. O plugin guarda um histórico próprio (30 itens) em `%APPDATA%\MacroDeck\windows-media\notifications.json`, porque o Windows apaga o toast do banco quando você o limpa.
 - Permissão declarada no manifest: `fs:user-files`.
+
+## Publicação
+
+Cada GitHub Release dispara `.github/workflows/release.yml`, que usa o workflow oficial do Macro Deck para compilar (num runner Windows, porque o plugin usa a API de mídia do Windows) e enviar o build ao Creator Portal. O Portal revisa e assina; não há chave nem segredo neste repositório.
+
+## Aviso sobre IA
+
+O plugin não usa IA em tempo de execução. Parte do código, dos textos e do ícone foi criada com ajuda de IA e revisada e testada pelo publicador. Isso está declarado no manifest.
 
 ## Limitações
 
