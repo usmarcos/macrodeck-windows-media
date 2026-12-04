@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.macro-deck.app/plugin-manifest-v1.schema.json",
+  "manifestVersion": 1,
+  "id": "local.windows-media",
+  "name": "Mídia do Windows",
+  "version": "1.1.3",
+  "description": "Mostra no widget Reprodutor de música qualquer mídia tocando no Windows, com capa, progresso e controles, e adiciona o widget Notificações do Windows, com imagem quando houver.",
+  "icon": "Assets/icon.svg",
+  "entrypoints": {
+    "win-x64": { "executable": "runtimes/win-x64/WindowsMedia.dll", "runtime": { "kind": "FrameworkDependent", "dotnetVersion": "10.0" } }
+  },
+  "publisher": { "name": "local" },
+  "license": "MIT",
+  "permissions": ["fs:user-files"],
+  "compatibility": { "macroDeck": ">=3.0.0-0" },
+  "ai": { "interaction": false, "generatedContent": false, "generatedAssets": true, "services": [] }
+}
