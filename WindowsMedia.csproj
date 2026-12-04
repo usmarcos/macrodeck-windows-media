@@ -21,7 +21,7 @@
 		<PackageReference Include="MacroDeck.Plugin.Hosting" Version="3.0.0" />
 		<PackageReference Include="MacroDeck.Plugin.Serilog" Version="3.0.0" />
 		<PackageReference Include="MacroDeck.Sdk" Version="3.0.0" />
-		<PackageReference Include="Microsoft.Data.Sqlite" Version="9.0.0" />
+		<PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.15" />
 	</ItemGroup>
 
 	<ItemGroup>
