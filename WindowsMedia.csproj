@@ -8,6 +8,8 @@
 		<AssemblyName>WindowsMedia</AssemblyName>
 		<RootNamespace>WindowsMedia</RootNamespace>
 		<IsPackable>false</IsPackable>
+		<!-- Lets the Windows target build on any OS, so the shared release workflow can use its default runner. -->
+		<EnableWindowsTargeting>true</EnableWindowsTargeting>
 	</PropertyGroup>
 
 	<ItemGroup>

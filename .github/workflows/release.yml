@@ -12,5 +12,3 @@ jobs:
       version: ${{ github.event.release.tag_name }}
       source: .
       changelog: ${{ github.event.release.body }}
-      # The plugin targets net10.0-windows (Windows media session API), so it must build on Windows.
-      build-per-platform: true
